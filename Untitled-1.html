@@ -1,0 +1,821 @@
+index.html.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Khaliq Rahim Medical Center | Healthcare & Wellness</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #073e32;
+    --dark: #052d25;
+    --green2: #0b6650;
+    --gold: #d7b46a;
+    --cream: #f8f7f2;
+    --white: #ffffff;
+    --text: #243d35;
+    --muted: #718078;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: var(--dark);
+    color: #e5dfcd;
+    text-align: center;
+    padding: 9px 15px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+header {
+    background: rgba(255,255,255,0.97);
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.05);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 47px;
+    height: 47px;
+    border-radius: 14px;
+    background: var(--green);
+    color: var(--gold);
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+}
+
+.brand-name h2 {
+    font-size: 16px;
+    color: var(--green);
+    font-weight: 800;
+}
+
+.brand-name p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a68b51;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #42554c;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #b38d43;
+}
+
+.nav-btn {
+    background: var(--green);
+    color: white !important;
+    padding: 13px 21px;
+    border-radius: 5px;
+}
+
+/* HERO */
+
+.hero {
+    background:
+    radial-gradient(circle at 85% 35%, rgba(215,180,106,.16), transparent 30%),
+    linear-gradient(120deg, #052e26, #0b5b46);
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 80px 9%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "+";
+    position: absolute;
+    right: 8%;
+    top: 10%;
+    font-size: 420px;
+    font-weight: 200;
+    color: rgba(255,255,255,.035);
+}
+
+.hero-content {
+    max-width: 680px;
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid rgba(215,180,106,.6);
+    color: var(--gold);
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5.5vw, 65px);
+    color: white;
+    line-height: 1.18;
+    margin-bottom: 23px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #d0ded7;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 540px;
+    margin-bottom: 34px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #173c30;
+    padding: 16px 28px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* FEATURES */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background: white;
+    max-width: 1050px;
+    margin: -35px auto 0;
+    position: relative;
+    z-index: 3;
+    box-shadow: 0 10px 35px rgba(0,0,0,.07);
+    border-radius: 9px;
+}
+
+.feature {
+    padding: 27px 20px;
+    text-align: center;
+    border-right: 1px solid #eee;
+}
+
+.feature:last-child {
+    border: none;
+}
+
+.feature span {
+    font-size: 25px;
+    color: #b38d43;
+}
+
+.feature h3 {
+    color: var(--green);
+    font-size: 14px;
+    margin-top: 9px;
+}
+
+.feature p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-heading small {
+    color: #ae8c4c;
+    letter-spacing: 3px;
+    font-weight: 800;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: var(--green);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 420px));
+    justify-content: center;
+    gap: 35px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 35px rgba(0,0,0,.06);
+    border: 1px solid #eeeae0;
+    transition: .35s;
+}
+
+.product-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 45px rgba(0,0,0,.11);
+}
+
+.product-visual {
+    height: 240px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    background: linear-gradient(140deg,#e2eee5,#c4dbcb);
+    overflow: hidden;
+}
+
+.product-visual.spermax {
+    background: linear-gradient(140deg,#e8e8d9,#d1dfc7);
+}
+
+.product-visual::before {
+    content: "";
+    width: 210px;
+    height: 210px;
+    border: 1px solid rgba(7,62,50,.13);
+    border-radius: 50%;
+    position: absolute;
+}
+
+.product-symbol {
+    width: 105px;
+    height: 105px;
+    display: grid;
+    place-items: center;
+    border-radius: 28px;
+    background: rgba(255,255,255,.75);
+    color: var(--green);
+    font-size: 51px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.product-content {
+    padding: 30px;
+}
+
+.product-label {
+    color: #ae8c4c;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.product-content h3 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin: 9px 0 13px;
+}
+
+.product-content p {
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.9;
+    min-height: 100px;
+}
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    margin-top: 22px;
+    padding-top: 20px;
+}
+
+.price small {
+    display: block;
+    font-size: 10px;
+    color: #89938c;
+}
+
+.price strong {
+    color: #a67f37;
+    font-size: 25px;
+}
+
+.details-btn {
+    padding: 12px 17px;
+    background: var(--green);
+    color: white;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.details-btn:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+/* ABOUT */
+
+.about {
+    background: #edf3ed;
+}
+
+.about-inner {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-art {
+    min-height: 310px;
+    background: linear-gradient(140deg,#073e32,#0b6650);
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-art::after {
+    content: "CARE & WELLNESS";
+    position: absolute;
+    bottom: 27px;
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #d8cda9;
+}
+
+.about-text small {
+    color: #a88847;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.about-text p {
+    color: #68766d;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* LOCATION */
+
+.location-card {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    box-shadow: 0 10px 35px rgba(0,0,0,.05);
+}
+
+.location-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.location-card h3 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.location-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 55px 8% 20px;
+    text-align: center;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+footer h2 span {
+    color: var(--gold);
+}
+
+footer p {
+    color: #b9c9c1;
+    font-size: 12px;
+    margin-top: 13px;
+    line-height: 1.8;
+}
+
+.footer-line {
+    height: 1px;
+    background: rgba(255,255,255,.12);
+    margin: 28px 0 20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 760px) {
+    header {
+        padding: 15px 5%;
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 80px 7%;
+        text-align: center;
+    }
+
+    .features {
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .feature {
+        padding: 20px 7px;
+    }
+
+    .feature h3 {
+        font-size: 11px;
+    }
+
+    .feature p {
+        font-size: 9px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .about-inner {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+}
+
+@media(max-width: 400px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .feature {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    .product-content {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    KHALIQ RAHIM MEDICAL CENTER · BHARA KAHU, ISLAMABAD
+</div>
+
+<header>
+    <div class="brand">
+        <div class="brand-icon">✚</div>
+        <div class="brand-name">
+            <h2>KHALIQ RAHIM</h2>
+            <p>MEDICAL CENTER</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+        <a href="#location">Location</a>
+        <a href="#location" class="nav-btn">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<main>
+<div class="hero" id="home">
+    <div class="hero-content">
+        <div class="tag">WELCOME TO OUR MEDICAL CENTER</div>
+
+        <h1>
+            Your Wellness,<br>
+            Our <span>Priority.</span>
+        </h1>
+
+        <p>
+            Welcome to Khaliq Rahim Medical Center.
+            Explore our featured products, discover
+            product information and find our location
+            in Bhara Kahu, Islamabad.
+        </p>
+
+        <a href="#products" class="primary-btn">
+            EXPLORE OUR PRODUCTS →
+        </a>
+    </div>
+</div>
+
+<!-- FEATURES -->
+
+<div class="features">
+    <div class="feature">
+        <span>✚</span>
+        <h3>Health & Wellness</h3>
+        <p>Explore our featured products</p>
+    </div>
+
+    <div class="feature">
+        <span>◇</span>
+        <h3>Product Information</h3>
+        <p>Details and pricing</p>
+    </div>
+
+    <div class="feature">
+        <span>⌖</span>
+        <h3>Our Location</h3>
+        <p>Bhara Kahu, Islamabad</p>
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+    <div class="section-heading">
+        <small>OUR COLLECTION</small>
+        <h2>Featured Products</h2>
+        <p>Explore our selected wellness products.</p>
+    </div>
+
+    <div class="products">
+
+        <div class="product-card">
+            <div class="product-visual">
+                <div class="product-symbol">✧</div>
+            </div>
+
+            <div class="product-content">
+                <div class="product-label">FEATURED PRODUCT 01</div>
+                <h3>Mental Care</h3>
+
+                <p>
+                    Discover Mental Care and explore its
+                    product information. Review the
+                    ingredients and manufacturer's verified
+                    information to understand its intended
+                    use. It is not a substitute for professional
+                    mental healthcare.
+                </p>
+
+                <div class="product-bottom">
+                    <div class="price">
+                        <small>PRODUCT PRICE</small>
+                        <strong>Rs. 1,000</strong>
+                    </div>
+
+                    <a href="#location" class="details-btn">
+                        Details →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-visual spermax">
+                <div class="product-symbol">❋</div>
+            </div>
+
+            <div class="product-content">
+                <div class="product-label">FEATURED PRODUCT 02</div>
+                <h3>Spermax</h3>
+
+                <p>
+                    Explore Spermax product information,
+                    including its ingredients and intended
+                    use. Consult the manufacturer's verified
+                    product details and a qualified healthcare
+                    professional before use.
+                </p>
+
+                <div class="product-bottom">
+                    <div class="price">
+                        <small>PRODUCT PRICE</small>
+                        <strong>Rs. 2,100</strong>
+                    </div>
+
+                    <a href="#location" class="details-btn">
+                        Details →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="about-inner">
+
+        <div class="about-art">
+            ✚
+        </div>
+
+        <div class="about-text">
+            <small>ABOUT OUR CENTER</small>
+
+            <h2>Khaliq Rahim Medical Center</h2>
+
+            <p>
+                Welcome to Khaliq Rahim Medical Center.
+                Our center provides information about
+                available products, pricing and location.
+
+                Visit us at Kiyani Road, Bhara Kahu,
+                Islamabad to learn more about our services
+                and available products.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LOCATION -->
+
+<section id="location">
+
+    <div class="section-heading">
+        <small>FIND US</small>
+        <h2>Visit Our Center</h2>
+        <p>We look forward to welcoming you.</p>
+    </div>
+
+    <div class="location-card">
+
+        <div class="location-icon">📍</div>
+
+        <h3>Khaliq Rahim Medical Center</h3>
+
+        <p>
+            Kiyani Road, Bhara Kahu,<br>
+            Islamabad, Pakistan
+        </p>
+
+        <a
+        href="https://www.google.com/maps/search/?api=1&query=Kiyani+Road+Bhara+Kahu+Islamabad"
+        target="_blank"
+        rel="noopener"
+        class="primary-btn">
+            OPEN GOOGLE MAPS →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Khaliq Rahim <span>Medical Center</span></h2>
+
+    <p>Kiyani Road, Bhara Kahu, Islamabad, Pakistan</p>
+
+    <div class="footer-line"></div>
+
+    <p>
+        © 2026 Khaliq Rahim Medical Center.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Product information is not medical advice.
+        Consult a qualified healthcare professional
+        regarding health concerns and product use.
+    </p>
+
+</footer>
+
+</body>
+</html>
